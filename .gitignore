@@ -1,0 +1,16 @@
+Paste:
+
+```gitignore
+
+*.class
+
+bin/
+out/
+target/
+
+.vscode/
+.idea/
+
+.DS_Store
+
+*.log
